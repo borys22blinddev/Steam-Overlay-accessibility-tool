@@ -37,6 +37,9 @@ plik ponownie i wybierz „No” (Nie); na Linuksie `./steam-overlay-access-linu
 
 Na Linuksie do mowy potrzebny jest speech-dispatcher (ten sam, którego używa Orca).
 
+Dodatek do NVDA w folderze `nvda-addon` włącza i wyłącza program skrótem
+NVDA+Shift+O i mówi, czy jest włączony – szczegóły w `nvda-addon/README.md`.
+
 ## Uruchamianie ze źródeł (Linux)
 
     ./install.sh
